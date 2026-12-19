@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reverse OTP"
+  short_description: "Add phone verification via Telegram or WhatsApp"
+  default_prompt: "Use $reverse-otp to add phone verification without SMS to my app."
